@@ -1,14 +1,15 @@
 {
   "heartbeat": {
-    "last_status": "failed",
+    "last_status": "success",
     "last_failed": "2026-12-29T10:07:36Z",
-    "total_runs": 2,
-    "total_successes": 0,
+    "total_runs": 3,
+    "total_successes": 1,
     "total_failures": 2,
-    "consecutive_failures": 2,
-    "success_rate": 0,
-    "last_error": "anthropic: timeout",
-    "last_dispatch": "2026-12-29T01:48:18Z"
+    "consecutive_failures": 0,
+    "success_rate": 0.33,
+    "last_error": null,
+    "last_dispatch": "2026-12-29T01:48:18Z",
+    "last_success": "2026-12-29T10:27:55Z"
   },
   "lively-apps-hunt": {
     "last_status": "failed",
