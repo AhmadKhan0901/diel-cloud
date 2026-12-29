@@ -1,13 +1,13 @@
 {
   "heartbeat": {
-    "last_status": "dispatched",
-    "last_failed": "2026-12-28T18:50:41Z",
-    "total_runs": 1,
+    "last_status": "failed",
+    "last_failed": "2026-12-29T10:07:36Z",
+    "total_runs": 2,
     "total_successes": 0,
-    "total_failures": 1,
-    "consecutive_failures": 1,
+    "total_failures": 2,
+    "consecutive_failures": 2,
     "success_rate": 0,
-    "last_error": "venice: timeout",
+    "last_error": "anthropic: timeout",
     "last_dispatch": "2026-12-29T01:48:18Z"
   }
 }
